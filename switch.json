@@ -5,12 +5,12 @@
     "지한": {
       "enabled": true,
       "pc_id": "035E02D8-04D3-057B-7006-070700080009",
-      "last_seen": 1795186014.4889243,
+      "last_seen": 1795186027.3729832,
       "bot_running": false,
       "fish_count": 2761,
       "fail_count": 229,
       "current_stage": "대기 중",
-      "app_version": "1.0.0"
+      "app_version": "1.0.1"
     },
     "써기": {
       "enabled": true,
