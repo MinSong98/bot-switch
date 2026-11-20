@@ -1,1 +1,12 @@
-{"enabled": true}
+{
+  "users": {
+    "시온": {
+      "enabled": true,
+      "pc_id": ""
+    },
+    "써기": {
+      "enabled": true,
+      "pc_id": ""
+    }
+  }
+}
