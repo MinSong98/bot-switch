@@ -2,7 +2,9 @@
   "users": {
     "지한": {
       "enabled": false,
-      "pc_id": "035E02D8-04D3-057B-7006-070700080009"
+      "pc_id": "035E02D8-04D3-057B-7006-070700080009",
+      "last_seen": 1795176565.87677,
+      "bot_running": false
     },
     "써기": {
       "enabled": false,
