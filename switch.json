@@ -5,11 +5,11 @@
     "지한": {
       "enabled": true,
       "pc_id": "035E02D8-04D3-057B-7006-070700080009",
-      "last_seen": 1795187095.2956936,
+      "last_seen": 1795187096.3000243,
       "bot_running": true,
       "fish_count": 2762,
       "fail_count": 229,
-      "current_stage": "낚기 성공",
+      "current_stage": "재던지기 대기",
       "app_version": "1.0.1",
       "session_start": 1795187086.9169016
     },
