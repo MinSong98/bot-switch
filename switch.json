@@ -13,8 +13,8 @@
     "시온": {
       "enabled": true,
       "pc_id": "03FF0210-04E0-0534-2006-380700080009",
-      "last_seen": 1795181467.8279357,
-      "bot_running": false
+      "last_seen": 1795181477.5200706,
+      "bot_running": true
     }
   }
 }
