@@ -1,4 +1,6 @@
 {
+  "latest_version": "1.0.0",
+  "download_url": "",
   "users": {
     "지한": {
       "enabled": true,
@@ -11,7 +13,7 @@
     "써기": {
       "enabled": true,
       "pc_id": "EDF618D8-B550-ED2F-CF3F-A036BCCFC8C1",
-      "last_seen": 1795185618.7795277,
+      "last_seen": 1795185521.8692682,
       "bot_running": false,
       "fish_count": 2561,
       "fail_count": 171,
