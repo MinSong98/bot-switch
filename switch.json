@@ -10,7 +10,11 @@
     },
     "써기": {
       "enabled": true,
-      "pc_id": "EDF618D8-B550-ED2F-CF3F-A036BCCFC8C1"
+      "pc_id": "EDF618D8-B550-ED2F-CF3F-A036BCCFC8C1",
+      "last_seen": 1795184862.2895148,
+      "bot_running": false,
+      "fish_count": 2552,
+      "fail_count": 171
     },
     "시온": {
       "enabled": true,
