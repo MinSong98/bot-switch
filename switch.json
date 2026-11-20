@@ -16,11 +16,11 @@
     "써기": {
       "enabled": true,
       "pc_id": "EDF618D8-B550-ED2F-CF3F-A036BCCFC8C1",
-      "last_seen": 1795187419.1010745,
-      "bot_running": false,
+      "last_seen": 1795187425.090477,
+      "bot_running": true,
       "fish_count": 2561,
       "fail_count": 171,
-      "session_start": 1795184966.8036232
+      "session_start": 1795187424.3982365
     },
     "시온": {
       "enabled": true,
