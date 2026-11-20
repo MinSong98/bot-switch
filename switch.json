@@ -3,8 +3,8 @@
     "지한": {
       "enabled": true,
       "pc_id": "035E02D8-04D3-057B-7006-070700080009",
-      "last_seen": 1795178495.1796074,
-      "bot_running": false
+      "last_seen": 1795178506.5173993,
+      "bot_running": true
     },
     "써기": {
       "enabled": false,
