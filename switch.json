@@ -11,7 +11,7 @@
       "pc_id": ""
     },
     "시온": {
-      "enabled": false,
+      "enabled": true,
       "pc_id": "03FF0210-04E0-0534-2006-380700080009",
       "last_seen": 1795181643.0740125,
       "bot_running": true
