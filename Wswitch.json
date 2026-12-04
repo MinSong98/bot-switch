@@ -26,16 +26,29 @@
     "offline_grace_period_hours": 0
   },
   "admins": {},
-  "users": {},
-  "devices": {},
+  "users": {
+    "본PC": {
+      "enabled": true,
+      "display_name": "본PC"
+    }
+  },
+  "devices": {
+    "a58be2e5098d1268f7efed32b16595da1ca6d5f5a337289754cace7868cf71be": {
+      "device_id": "a58be2e5098d1268f7efed32b16595da1ca6d5f5a337289754cace7868cf71be",
+      "user_id": "본PC",
+      "device_name": "ParkJiHan",
+      "status": "approved",
+      "updated_at": "2026-12-04T13:26:19+00:00"
+    }
+  },
   "approval_requests": {},
   "settings": {},
   "commands": {},
   "logs": {},
   "sync": {
     "revision": 1,
-    "updated_at": null,
-    "updated_by": null
+    "updated_at": "2026-12-04T13:26:23+00:00",
+    "updated_by": "Whale Fishing Manager"
   },
   "security": {
     "public_file_safe": true,
