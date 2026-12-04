@@ -1,45 +1,48 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "product": {
     "id": "whale-fishing",
-    "name": "Whale Fishing",
-    "client_name": "Whale Fishing",
-    "manager_name": "Whale Fishing Manager"
+    "name": "Whale Fishing"
   },
   "release": {
     "channel": "stable",
     "latest_version": "1.0.0",
     "minimum_supported_version": "1.0.0",
     "maintenance_mode": false,
-    "maintenance_message": "Whale Fishing is temporarily unavailable. Please try again later."
-  },
-  "distribution": {
-    "update_check_enabled": false,
-    "download_url": null,
-    "release_notes_url": null
+    "maintenance_message": ""
   },
   "features": {
     "remote_management_enabled": false,
     "device_registration_enabled": false,
     "remote_settings_enabled": false,
     "remote_commands_enabled": false,
-    "usage_telemetry_enabled": false
+    "usage_logs_enabled": false
   },
-  "device_policy_defaults": {
+  "policy": {
     "max_devices_per_user": 1,
     "allow_unlimited_devices": false,
     "new_device_requires_admin_approval": true,
-    "device_replacement_requires_approval": true
-  },
-  "client_policy": {
-    "require_server_validation_for_pro": true,
-    "allow_offline_grace_period": false,
+    "device_replacement_requires_approval": true,
     "offline_grace_period_hours": 0
   },
+  "admins": {},
+  "users": {},
+  "devices": {},
+  "approval_requests": {},
+  "settings": {},
+  "commands": {},
+  "logs": {},
+  "sync": {
+    "revision": 1,
+    "updated_at": null,
+    "updated_by": null
+  },
   "security": {
-    "config_is_public": true,
+    "public_file_safe": true,
     "contains_secrets": false,
-    "accept_unsigned_remote_commands": false,
+    "contains_private_user_data": false,
+    "admin_token_in_file": false,
+    "allow_unsigned_commands": false,
     "allow_arbitrary_code_execution": false
   }
 }
